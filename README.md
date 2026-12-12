@@ -96,7 +96,7 @@ The main objective is to understand residential property market trends, compare 
 
 ## 👨‍💻 Author
 
-Aryan Doke
+GitHub: @AryanDoke13
 
 **Project:** Mumbai Real Estate Sales, Rental & Inventory Analysis
 
