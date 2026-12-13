@@ -1,7 +1,6 @@
-# 🏙️ Mumbai Real Estate Sales, Rental & Inventory Analysis
+# 🏙️ Mumbai Real Estate Sales, Rental & Inventory Analysis #
 
 ## 📌 Project Overview
-
 This project focuses on analysing the Mumbai residential real estate market using Microsoft Power BI. It provides insights into property sales, rental activity, unsold inventory and monthly trends across different locations in Mumbai.
 
 The dashboard helps understand property demand based on apartment sizes (1BHK, 2BHK, 3BHK and 4BHK).
